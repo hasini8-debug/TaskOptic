@@ -4,12 +4,10 @@
   <b>A modern productivity application designed to organize tasks, manage deadlines, track progress, and improve everyday productivity.</b>
 </p>
 
-```html
 <p align="center">
   <a href="https://taskoptic.vercel.app">🌐 Live Application</a> •
   <a href="https://github.com/hasini8-debug/TaskOptic">GitHub Repository</a>
 </p>
-```
 
 ---
 
