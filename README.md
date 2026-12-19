@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_LIVE_DEPLOYMENT_URL">🌐 Live Application</a> •
-  <a href="YOUR_GITHUB_REPOSITORY_URL">GitHub Repository</a>
+  <a href="[YOUR_LIVE_DEPLOYMENT_URL](https://taskoptic.vercel.app)">🌐 Live Application</a> •
+  <a href="[YOUR_GITHUB_REPOSITORY_URL](https://github.com/hasini8-debug/TaskOptic.git )">GitHub Repository</a>
 </p>
 
 ---
@@ -124,7 +124,7 @@ cd "Task 2"
 
 Explore the application:
 
-**[Visit TaskOptic](YOUR_LIVE_DEPLOYMENT_URL)**
+**[Visit TaskOptic]([YOUR_LIVE_DEPLOYMENT_URL](https://taskoptic.vercel.app))**
 
 ## 👩‍💻 Developed By
 
