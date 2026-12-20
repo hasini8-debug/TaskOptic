@@ -47,7 +47,6 @@ The application focuses on simplifying task management through a clean interface
 | CSS3 | Styling, layouts, responsive design and animations |
 | JavaScript (ES6+) | Application logic and DOM manipulation |
 | Browser localStorage | Persistent task data storage |
-| Lucide Icons | Interface icons |
 | Git & GitHub | Version control and source code hosting |
 | VS Code | Development environment |
 
